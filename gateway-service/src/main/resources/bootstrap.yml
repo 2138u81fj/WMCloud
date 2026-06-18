@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: gateway-service
+  cloud:
+    nacos:
+      discovery:
+        server-addr: ${nacos.host}:${nacos.port}
+        namespace: ${nacos.namespace}
+    gateway:
+      routes:
+        - id: user-service
+          uri: lb://user-service
+          predicates:
+            - Path=/user/**
+          filters:
+            - StripPrefix=1
+#
+        - id: rider-service
+          uri: lb://rider-service
+          predicates:
+            - Path=/rider/**
+          filters:
+            - StripPrefix=1
+#
+        - id: merchant-service
+          uri: lb://merchant-service
+          predicates:
+            - Path=/merchant/**
+          filters:
+            - StripPrefix=1
+#
+        - id: admin-service
+          uri: lb://admin-service
+          predicates:
+            - Path=/admin/**
+          filters:
+            - StripPrefix=1
+  profiles:
+    include: nacos
+server:
+  port: 9000

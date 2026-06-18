@@ -1,0 +1,5 @@
+nacos:
+  host: 192.168.239.130
+  port: 8848
+  namespace: 8d367964-69c9-4cfa-8f32-2beb0158767e
+

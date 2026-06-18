@@ -1,0 +1,10 @@
+spring:
+  profiles:
+    include: nacos
+  cloud:
+    nacos:
+      server-addr: ${nacos.host}:${nacos.port}
+      discovery:
+        namespace: ${nacos.namespace}
+
+

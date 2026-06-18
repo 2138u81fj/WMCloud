@@ -1,0 +1,43 @@
+spring:
+  cloud:
+    nacos:
+      config:
+        namespace: ${nacos.namespace}
+        extension-configs:
+          - data-id: common-yaml
+            group: DEFAULT_GROUP
+            file-extension: yaml
+            refresh: true
+      server-addr: ${nacos.host}:${nacos.port}
+      discovery:
+        server-addr: ${nacos.host}:${nacos.port}
+        namespace: ${nacos.namespace}
+  profiles:
+    include: nacos
+  application:
+    name: rider-service
+
+
+
+
+
+
+
+
+
+
+#baidu:
+#  ak: Z9nlbAW16MNYrc3Y1SnAXgoLeZl8GGsk
+#
+#zfb:
+#  privateKey: "MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCJHiZSzPsvSNaMbLG7qJbct47h4vl8NwbyUDNW2IyW5SehxP0ty8KLlH1QOOYrXBx/LITuFW/W9mY1NReFGmyIRKMgh9TPsjkFH+CGSipABRsAJ4Nm32tq11zI2xD5dHQfJG1050YJmGqzd/dIEB5TP0c6WO1mk5WC/FYOjctZ/2Wvu7T7KuJPwI24Enyv4f+u1sP6C5o+tPpkq+xiHtam+xg9OYPP8rBFOfkcsafvDC+uqNmFf0850+d5PHWo9AedmgXyoN7cGnOXQyo1iTbhy8iLx8hbxC0RlbMPqbirYsI4JrXGYyRHMlRLm060iAIPEziFv6j6CbF2qjrFqJJdAgMBAAECggEAVEwv3Wnd50UNegl8/1T3YryK4D6tiPs/jwtVdMfvLvm08tRrnpMNiMiCfiZtAy0+68SP+Ns/BdY4IfABBLipDuG7tE0tvX7hZVAitgy0iuVYozCnrUAgBvBeP7HGbsZ0eYzoqh1hRpboymsvoKMgMafOf4Wadhy3p27A7XOpGCttd36/2nOTTHx2JSBW4IRi0CO5zg+aag+mi+KMZ1AD4bR0GNJpqydc5VigpNxBzSYySV7W5Onz1DjInYpshbRq+TMGErzDufJNdvusWigFFr0quDX/LV8D0hOJa79jFyZgVu2h+zKW/3KMe927oGf6RlOITJJUTdDyQLeut3W+oQKBgQDc2iY2EpR3c0FNY/oHOdYFf8NtQIINnsa8a2IVV4i832S7iXygOrGmdJeUeFPN3WScdHdUowceW80A+6HI5W1WBf6aiSJsLSfAHw9P/5LsCxjre0w2KFNfl4n341FOwP4d+eGpBQxp/PgXrE3YjKG/b0uX044xC92Aludrw2EXxQKBgQCe8IkKRWAZv6Vm1cKlC6NvvpW5l0MvQHO35jucsGxwENGgAyNDp6Xl2r1o0dqaoVoDBLaAfunEKnCfMv9246hWyVaP3X7wzSQZW1ykOU1C4qEj0vEbbW4qI78e2XYpw7O3slJWDbBATBXuiB9kvuFh8KIAxvdRy0hOUdFpx5YhuQKBgQC6SYhRs/pnh2Bd1ybfUXmlyc8eKHuK4ZLg+/MP7XX5WrWtOptUzC1tKotxQM3vp/9luReu3JT0lpqlaZtdyaggF45a67GNbclJ1OkloX5cfD/Y4Xe3duxchYZrAeNjeobe4hfmacu+2xKpZT2Em5sTzt0Eg/48gLWl8aPi0jrjwQKBgE3AZYm8vnJaKlPQJlQPCXjUxvHvaVJoOTOxUWApfiKkV6frYQjrrmBvTVFFt6cFX78yQwVBEKKCEG4QyKAkZmluPQZL2Jl8ATjWVM+RqJYbv7CCtKgyND4xFoHE5+Uuc3Bdr6GhOKN7lQ8HUDQ8nI0I5ndy3fIJe+m0ZLlWhb8hAoGAL8gRKlpVkwlXOlYwo6tLSdFCJAY0orXpQLkj6Sfh5ZU6GZh8rKRF+Vjdfl6S+1ycRh46/fJa+cMCUlMVmGA4QD0kBJLUjXZtGqLLuAEWGwncf7YFkE5lvNU6bOYfaWdBgTkcUcij/wVSzWS2vBCInJpTxB8eZlmB96u7h84/bIk="
+#  alipayPublicKey: "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy2RaQkXAfmzQsuEHILIF65yrJ9skr5mSlEwZo9ccrYr+NZLtKNdAaqd60hIFYof1sHaAKtC1gpjnc1RqSfL1hTcF95UBG5/VmYBGTlRYDW2Awq1IVgu8JotE2mPi9kxiMFqaqbZQ6aUZvsimhC2Vzg1VDw5A/jsF6+qSZcNFIWFlTjLLj5jGVx1AZKi0kT5tm8yi+DheMnzJsrigQXOAt6RK7rLPONKdvHpFqCOc3DbUD71kGz0QDmYPoUA6/6iXh4rXAQGaEzBVOUM0l8YrxNViofpcR/f3aZfT2A/TekgeQy1R8L+TEC2KXJjeM4ydxlnpa6LOKyt32PSUx/61VwIDAQAB"
+#  appId: "9021000150669201"
+#  serverUrl: "https://openapi-sandbox.dl.alipaydev.com/gateway.do"
+#  notifyUrl: "http://a8bbd8db.natappfree.cc/notifyUrl"
+#
+#qny:
+#  ak: "otgd6w-hfPDL4mVYoY8ntpaHwdDob9F1M_mI1Vet"
+#  sk: "RehxuTUwPPiqap8SgSQSkojTXDSwiqzoZB9NUi6y"
+#  bucketName: "buka-test11"
+#  serverUrl: "http://szzj80exa.hb-bkt.clouddn.com"

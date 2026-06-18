@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: stock-service
+  profiles:
+    include: datasource
+server:
+  port: 7100
+datasource:
+  host: 192.168.239.130
+  port: 3306
+  username: root
+  password: 123456
+  database: wm_stock_db

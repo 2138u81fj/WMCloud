@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="stock-service" />
+        <module name="talk-service" />
+        <module name="out-service" />
+        <module name="pay-service" />
+        <module name="common" />
+        <module name="rider-service" />
+        <module name="gateway-service" />
+        <module name="merchant-service" />
+        <module name="order-service" />
+        <module name="user-service" />
+        <module name="admin-service" />
+        <module name="commom-yml" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="common-yml" target="8" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
